@@ -1,0 +1,15 @@
+# Advent of Code asks that puzzle text and inputs not be published.
+# Readers can get their own from https://adventofcode.com.
+description.txt
+input_small.txt
+input_large.txt
+advent_of_code_2024/**/full*.csv
+advent_of_code_2024/**/full*.cs
+
+# saved psql output
+advent_of_code_2024/day3/1
+advent_of_code_2024/day3/2
+
+# editor swap files
+.*.sw?
+.swp
